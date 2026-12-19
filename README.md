@@ -16,5 +16,3 @@ Open `index.html` in a browser. The page uses relative paths, so keep the assets
 The page is plain HTML, CSS, and JavaScript; it does not need a build step.
 
 ## Included reference code and assets
-
-The Symbiote theme transition and fold cover artwork are adapted from [Vishal Kaithoju’s portfolio repository](https://github.com/vishalx0707/vishal-portfolio-site). See `SYMBIOTE-LICENSE.txt` and `VISHAL-PORTFOLIO-LICENSE.txt` for the MIT notices.
