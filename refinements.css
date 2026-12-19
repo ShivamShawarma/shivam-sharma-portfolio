@@ -1,0 +1,169 @@
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700&display=swap');
+
+/* Satoshi is the primary typeface used by the reference portfolio. */
+body,body *{font-family:'Satoshi',Arial,sans-serif!important}
+.quiet-label,.preview-ui-top,.tiny-pill,.metric-row,.report-stats small,.art-data b,.art-lowcode b,.browser-bar span,.browser-body>small,.education-meta,.tools-label{font-family:'Satoshi',Arial,sans-serif!important;letter-spacing:.055em}
+.search-dialog input{font:12px 'Satoshi',Arial,sans-serif!important}
+.linkedin-mark{font:700 10px 'Satoshi',Arial,sans-serif!important}
+
+/* Darker graphic palette keeps the dashboards and workflow illustrations legible. */
+:root{--graphic-bg:#303631;--graphic-surface:#3d453e;--graphic-soft:#485148;--graphic-line:#5d685c;--graphic-ink:#f0f3ed;--graphic-muted:#c0c9bd;--graphic-accent:#b8d79f;--graphic-accent-soft:#53664f;--graphic-chip:#4a5649}
+.project-preview,.automation-art,.lowcode-feature-art{background:var(--graphic-bg)!important}
+.preview-ui,.feature-browser{background:var(--graphic-surface)!important;border-color:var(--graphic-line)!important;color:var(--graphic-ink)!important;box-shadow:0 8px 24px rgba(0,0,0,.25)!important}
+.preview-ui-top{color:var(--graphic-muted)!important;border-color:var(--graphic-line)!important}
+.tiny-pill{background:var(--graphic-accent-soft)!important;color:var(--graphic-accent)!important}
+.performance-ui>strong,.metric-row b{color:var(--graphic-ink)!important}
+.metric-row,.report-stats small,.report-stats b{color:var(--graphic-muted)!important}
+.progress-line{background:var(--graphic-line)!important}.progress-line i{background:var(--graphic-accent)!important}
+.preview-chips i,.toolkit-actions span,.feature-action-row span{background:var(--graphic-chip)!important;color:var(--graphic-accent)!important}
+.report-stats div{background:var(--graphic-soft)!important}.mini-chart{border-color:var(--graphic-line)!important}.mini-chart i{background:var(--graphic-accent)!important}.mini-chart i:nth-child(even){background:#7d9474!important}
+.shift-days,.shift-row{color:var(--graphic-muted)!important}.shift-row{border-color:var(--graphic-line)!important}.shift-row i{background:var(--graphic-accent)!important}.shift-row i.off{background:var(--graphic-soft)!important}
+.toolkit-ui>small,.browser-bar span{color:var(--graphic-muted)!important}.browser-bar{background:var(--graphic-soft)!important}.browser-bar i{background:var(--graphic-muted)!important}.browser-body>small{color:var(--graphic-muted)!important}.toolkit-ui .sparkle{color:var(--graphic-accent)!important}
+.flow-node{background:var(--graphic-surface)!important;border-color:var(--graphic-line)!important;color:var(--graphic-ink)!important}.art-flow>i,.lowcode-bracket,.lowcode-arrow{color:var(--graphic-accent)!important}.data-dot{background:var(--graphic-accent)!important}.art-data b{color:var(--graphic-muted)!important}.data-lines i{background:var(--graphic-accent)!important}.lowcode-blocks i{background:var(--graphic-line)!important}
+
+/* Apply dark mode to page surfaces, typography, links, and controls. */
+html[data-theme="dark"]{--canvas:#151715;--paper:#1d201d;--ink:#f3f4f0;--body:#e5e9e2;--soft:#b7beb5;--faint:#969e95;--line:#3a403a;--tile:#292e29;--tile-2:#353b35;--graphic-bg:#252b26;--graphic-surface:#303831;--graphic-soft:#3a443a;--graphic-line:#536151;--graphic-ink:#f5f7f2;--graphic-muted:#c9d2c5;--graphic-accent:#c3e5a9;--graphic-accent-soft:#43553f;--graphic-chip:#394638;background:var(--canvas);color:var(--body);color-scheme:dark}
+html[data-theme="dark"] .page-shell{background:var(--paper);color:var(--body)}
+html[data-theme="dark"] .site-header,html[data-theme="dark"] .main-nav{background:rgba(29,32,29,.96);border-color:var(--line)}
+html[data-theme="dark"] .brand,html[data-theme="dark"] .main-nav a,html[data-theme="dark"] .availability,html[data-theme="dark"] .name-line h1,html[data-theme="dark"] .role,html[data-theme="dark"] .intro-copy,html[data-theme="dark"] .icon-link,html[data-theme="dark"] .section-heading h2,html[data-theme="dark"] .project-meta h3,html[data-theme="dark"] .experience-heading h3,html[data-theme="dark"] .education-entry h3,html[data-theme="dark"] .closing-contact h2{color:var(--ink)}
+html[data-theme="dark"] .pronouns,html[data-theme="dark"] .location,html[data-theme="dark"] .availability small,html[data-theme="dark"] .icon-link small,html[data-theme="dark"] .section-heading>a,html[data-theme="dark"] .project-meta details,html[data-theme="dark"] .project-description,html[data-theme="dark"] .section-intro,html[data-theme="dark"] .automation-item p,html[data-theme="dark"] .lowcode-feature-copy>p:not(.quiet-label),html[data-theme="dark"] .experience-heading p,html[data-theme="dark"] .experience-list-grid span,html[data-theme="dark"] .experience-extra p,html[data-theme="dark"] .education-entry p,html[data-theme="dark"] .education-entry>span,html[data-theme="dark"] .closing-contact>p{color:var(--soft)}
+html[data-theme="dark"] .availability .online-dot{background:#a6d58b}
+html[data-theme="dark"] .profile-tile{background:linear-gradient(145deg,#3a443a,#29312a);color:#eef5e9}
+html[data-theme="dark"] .profile-tile:before,html[data-theme="dark"] .profile-tile:after{border-color:rgba(226,241,216,.25)}
+html[data-theme="dark"] .profile-tile i{background:#536b4e}html[data-theme="dark"] .profile-tile b{color:#d0ddc8}
+html[data-theme="dark"] .hire-link{color:var(--ink);border-color:#7a8578;background:#252a25}
+html[data-theme="dark"] .search-button{color:var(--ink);border-color:var(--line);background:#252925}
+html[data-theme="dark"] kbd{background:#373d37;color:#e3e8df}
+html[data-theme="dark"] .theme-button,html[data-theme="dark"] .mobile-menu{color:var(--ink)}
+html[data-theme="dark"] .resume-link{border-color:var(--line)}
+html[data-theme="dark"] .project-meta h3 span,html[data-theme="dark"] .project-meta summary,html[data-theme="dark"] .closing-contact>a,html[data-theme="dark"] .experience-heading p a{color:var(--ink)}
+html[data-theme="dark"] .education-logo{background:#303630;color:#e5eddf}
+html[data-theme="dark"] .site-footer{border-color:var(--line);color:var(--soft)}html[data-theme="dark"] .site-footer a{color:var(--ink)}
+html[data-theme="dark"] .search-dialog{background:#242824;color:var(--ink);border-color:var(--line)}html[data-theme="dark"] .search-dialog input{background:#1c201c;color:var(--ink);border-color:#4b5349}
+html[data-theme="dark"] .search-results a{color:var(--soft)}html[data-theme="dark"] .search-results a:hover{background:#353d34}
+html[data-theme="dark"] .search-close{color:var(--soft)}html[data-theme="dark"] .detail-copy{background:#252a25;color:var(--soft);border-color:#4b5349}html[data-theme="dark"] .detail-copy b{color:var(--ink)}
+@media(max-width:700px){html[data-theme="dark"] .main-nav{box-shadow:0 8px 14px rgba(0,0,0,.35)}}
+
+/* Larger type and stronger section hierarchy. */
+body{font-size:15px;line-height:1.68}
+.main-nav a{font-size:13px}
+.search-button{font-size:11px}
+.name-line h1{font-size:30px}
+.role{font-size:16px}
+.location{font-size:13px}
+.availability{font-size:13px}
+.availability small{font-size:10px}
+.intro-copy{font-size:15px;line-height:1.78}
+.section-heading h2{font-size:23px;font-weight:700;letter-spacing:-.55px}
+.section-heading>a{font-size:12px}
+.project-meta h3{font-size:17px;font-weight:500}
+.project-meta details{font-size:11px}
+.project-description{font-size:12px}
+.section-intro{font-size:13px}
+.automation-item h3{font-size:14px}
+.automation-item p{font-size:11px}
+.lowcode-feature-copy h3{font-size:19px}
+.lowcode-feature-copy>p:not(.quiet-label){font-size:12px}
+.experience-heading h3{font-size:18px}
+.experience-heading p,.experience-heading>span{font-size:12px}
+.experience-lead,.experience-list-grid p,.experience-extra p{font-size:12px}
+.education-entry h3{font-size:15px}
+.education-entry p,.education-entry>span{font-size:11px}
+.closing-contact h2{font-size:26px}
+.closing-contact>p,.closing-contact>a{font-size:12px}
+.site-footer{font-size:10px}
+.site-footer span:first-child,.site-footer span:nth-child(2),.site-footer a{font-size:10px}
+.quiet-label{font-size:9px}
+
+/* Blue gradient accents echo the reference header and footer. */
+.site-header{background:linear-gradient(105deg,rgba(222,231,255,.98) 0%,rgba(248,249,255,.97) 44%,rgba(222,236,255,.98) 100%)}
+.site-footer{background:linear-gradient(105deg,#e2eaff 0%,#f2f5ff 48%,#dce9ff 100%);border-top:1px solid #d8e2f5;color:#56657d}
+.project-preview,.automation-art,.lowcode-feature-art{background:var(--graphic-bg)!important}
+:root{--graphic-bg:linear-gradient(130deg,#203d73 0%,#2d5b91 55%,#477eb1 100%);--graphic-surface:#304f7c;--graphic-soft:#3d6392;--graphic-line:#6687af;--graphic-ink:#f3f7ff;--graphic-muted:#d0def1;--graphic-accent:#b7dcff;--graphic-accent-soft:#254b7b;--graphic-chip:#365b89}
+html[data-theme="dark"]{--graphic-bg:linear-gradient(130deg,#101c39 0%,#17386a 56%,#235184 100%);--graphic-surface:#243e64;--graphic-soft:#304f78;--graphic-line:#4a6b97;--graphic-ink:#f5f8ff;--graphic-muted:#d0def2;--graphic-accent:#add8ff;--graphic-accent-soft:#1c3b68;--graphic-chip:#2b4a75}
+html[data-theme="dark"] .site-header{background:linear-gradient(105deg,rgba(23,33,58,.98) 0%,rgba(29,37,59,.97) 48%,rgba(20,42,67,.98) 100%)}
+html[data-theme="dark"] .site-footer{background:linear-gradient(105deg,#172443 0%,#202a43 48%,#18304c 100%);border-color:#334762;color:#d1dbea}
+html[data-theme="dark"] .hire-link{background:#25344b;border-color:#7187a6;color:#f3f7ff}
+html[data-theme="dark"] .search-button{background:#25344b;border-color:#536985;color:#f3f7ff}
+html[data-theme="dark"] kbd{background:#35435a;color:#e2ebf8}
+
+@media(max-width:700px){
+  body{font-size:14px}
+  .name-line h1{font-size:22px}
+  .role{font-size:13px}
+  .location{font-size:11px}
+  .availability{font-size:10px}
+  .availability small{font-size:8px}
+  .intro-copy{font-size:13px}
+  .section-heading h2{font-size:21px}
+  .project-meta h3{font-size:13px}
+  .project-description{font-size:10px}
+  .automation-item h3{font-size:12px}
+  .automation-item p,.experience-lead,.experience-list-grid p,.experience-extra p{font-size:10px}
+  .lowcode-feature-copy h3{font-size:17px}
+  .lowcode-feature-copy>p:not(.quiet-label){font-size:11px}
+  .experience-heading h3{font-size:15px}
+  .education-entry h3{font-size:13px}
+  .closing-contact h2{font-size:22px}
+  .closing-contact>p,.closing-contact>a{font-size:11px}
+}
+
+/* Make supporting copy readable at a glance. */
+:root{--copy-color:#4d4f4c;--muted-copy:#656863}
+html[data-theme="dark"]{--copy-color:#d2d8d0;--muted-copy:#c0c8bd}
+.intro-copy{color:var(--copy-color)!important}
+.project-description{font-size:14px!important;line-height:1.62!important;color:var(--copy-color)!important}
+.project-meta details,.section-heading>a{font-size:12px!important;color:var(--muted-copy)!important}
+.section-intro,.automation-item p,.lowcode-feature-copy>p:not(.quiet-label),.experience-lead,.experience-list-grid span,.experience-extra p,.education-entry p,.education-entry>span,.closing-contact>p,.site-footer{color:var(--copy-color)!important}
+.section-intro,.lowcode-feature-copy>p:not(.quiet-label),.experience-lead,.experience-extra p,.closing-contact>p{font-size:14px!important;line-height:1.65!important}
+.automation-item p,.experience-list-grid span,.education-entry p,.education-entry>span{font-size:13px!important;line-height:1.6!important}
+.site-footer span:first-child,.site-footer span:nth-child(2),.site-footer a{font-size:11px!important;color:var(--copy-color)!important}
+@media(max-width:700px){
+  .project-description{font-size:13px!important}
+  .section-intro,.lowcode-feature-copy>p:not(.quiet-label),.experience-lead,.experience-extra p,.closing-contact>p{font-size:13px!important}
+  .automation-item p,.experience-list-grid span,.education-entry p,.education-entry>span{font-size:12px!important}
+}
+
+/* Keep portfolio artwork constant through the wipe and across both themes. */
+:root{--graphic-bg:linear-gradient(130deg,#203d73 0%,#2d5b91 55%,#477eb1 100%);--graphic-surface:#304f7c;--graphic-soft:#3d6392;--graphic-line:#6687af;--graphic-ink:#f3f7ff;--graphic-muted:#d0def1;--graphic-accent:#b7dcff;--graphic-accent-soft:#254b7b;--graphic-chip:#365b89}
+html[data-theme="dark"]{--graphic-bg:linear-gradient(130deg,#203d73 0%,#2d5b91 55%,#477eb1 100%);--graphic-surface:#304f7c;--graphic-soft:#3d6392;--graphic-line:#6687af;--graphic-ink:#f3f7ff;--graphic-muted:#d0def1;--graphic-accent:#b7dcff;--graphic-accent-soft:#254b7b;--graphic-chip:#365b89}
+.profile-tile,html[data-theme="dark"] .profile-tile{background:linear-gradient(130deg,#203d73 0%,#2d5b91 55%,#477eb1 100%)!important;color:#f3f7ff!important}
+.profile-tile:before,.profile-tile:after,html[data-theme="dark"] .profile-tile:before,html[data-theme="dark"] .profile-tile:after{border-color:rgba(235,244,255,.28)!important}
+.profile-tile i,html[data-theme="dark"] .profile-tile i{background:#87afd7!important}
+.profile-tile b,html[data-theme="dark"] .profile-tile b{color:#e2efff!important}
+
+/* Keep the persistent chrome stable during the canvas sweep, then crossfade its palettes. */
+.site-header,.site-footer{position:relative;isolation:isolate;background:transparent!important;transition:border-color 260ms cubic-bezier(.22,1,.36,1),color 260ms cubic-bezier(.22,1,.36,1)}
+.site-header::before,.site-header::after,.site-footer::before,.site-footer::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;transition:opacity 260ms cubic-bezier(.22,1,.36,1)}
+.site-header::before,.site-footer::before{background:linear-gradient(105deg,#dee7ff 0%,#f8f9ff 44%,#deecff 100%);opacity:1}
+.site-header::after,.site-footer::after{background:linear-gradient(105deg,#17213a 0%,#1d253b 48%,#142a43 100%);opacity:0}
+.site-footer::before{background:linear-gradient(105deg,#e2eaff 0%,#f2f5ff 48%,#dce9ff 100%)}
+.site-footer::after{background:linear-gradient(105deg,#172443 0%,#202a43 48%,#18304c 100%)}
+html[data-theme="dark"] .site-header::before,html[data-theme="dark"] .site-footer::before{opacity:0}
+html[data-theme="dark"] .site-header::after,html[data-theme="dark"] .site-footer::after{opacity:1}
+.site-header *, .site-footer *{transition:color 260ms cubic-bezier(.22,1,.36,1),background-color 260ms cubic-bezier(.22,1,.36,1),border-color 260ms cubic-bezier(.22,1,.36,1)}
+.site-footer{border-top-color:transparent!important}
+.site-header .search-glass{transition:border-color 260ms cubic-bezier(.22,1,.36,1)}
+.site-header .search-glass::after{transition:background-color 260ms cubic-bezier(.22,1,.36,1)}
+
+/* Match the reference's separate textured cover banner; keep the nav and footer quiet. */
+.site-header{position:sticky!important;top:0;z-index:10;background:rgba(255,255,255,.74)!important;border-bottom-color:var(--line)!important;backdrop-filter:blur(14px)}
+html[data-theme="dark"] .site-header{position:sticky!important;top:0;z-index:10;background:rgba(29,32,29,.72)!important;border-bottom-color:var(--line)!important;backdrop-filter:blur(14px)}
+.site-header::before,.site-header::after,.site-footer::before,.site-footer::after{content:none!important;display:none!important}
+.site-footer{background:transparent!important;border-top:1px solid var(--line)!important}
+.theme-instant,.theme-instant *{transition:none!important;animation:none!important}
+.intro{padding-top:18px}
+.quick-links .icon-link,.quick-links .icon-link small,.quick-links .icon-link>span{transition:color 260ms cubic-bezier(.22,1,.36,1),background-color 260ms cubic-bezier(.22,1,.36,1)}
+
+/* Vishal-style textured cover with the same live light/dark fold preview. */
+.cover{position:relative;display:block;height:250px;margin-top:-68px;overflow:hidden;touch-action:pan-y pinch-zoom;user-select:none}
+.cover.shader-surface>picture,.cover.shader-surface>canvas{position:absolute;inset:0;width:100%;height:100%}
+.cover.shader-surface>picture{overflow:clip;pointer-events:none}
+.cover.shader-surface img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%;-webkit-user-drag:none}
+html[data-theme="dark"] .cover.shader-surface picture{filter:invert(1) hue-rotate(180deg) saturate(1.6) contrast(1.15) brightness(.77)}
+.cover::after{content:"";position:absolute;inset:52% 0 0;pointer-events:none;background:linear-gradient(transparent,rgba(255,255,255,.12) 24%,rgba(255,255,255,.55) 60%,rgba(255,255,255,.92) 88%,var(--paper))}
+html[data-theme="dark"] .cover::after{background:linear-gradient(transparent,rgba(32,33,32,.12) 24%,rgba(32,33,32,.55) 60%,rgba(32,33,32,.92) 88%,var(--paper))}
+.cover.shader-surface>canvas{opacity:0;pointer-events:none}
+.cover.shader-surface>canvas.is-rendering{opacity:1;transition:opacity 120ms linear}
+@media(max-width:899px){.cover{height:196px;margin-top:-60px}.intro{padding-top:18px!important}}
+
